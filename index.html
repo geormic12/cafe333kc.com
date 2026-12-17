@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/style.css?v=7">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -220,106 +220,188 @@
   <section id="menu" class="section menu">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">Thursday &ndash; Saturday Evening Menu</span>
-        <h2 class="section-title">Dinner Worth<br>Sitting Down <em>For</em></h2>
-        <p class="section-subtitle">Shareables for the table, gluten-free small plates, and dessert &mdash; served Thursday, Friday, and Saturday evenings.</p>
+        <span class="section-label">From Our Kitchen</span>
+        <h2 class="section-title">A Menu Worth<br>Sitting Down <em>For</em></h2>
+        <p class="section-subtitle">Shareables, gluten-free small plates, sandwiches, and dessert &mdash; explore our Thursday&ndash;Saturday evening menu and our lunch menu.</p>
       </div>
-      <div class="menu-grid">
-        <div class="menu-category">
-          <h3 class="menu-cat-title">Shareables <span class="menu-cat-subtitle">For the Table</span></h3>
-          <div class="menu-items">
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Vegetalian</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$19.00</span>
+      <div class="menu-tabs" role="tablist" aria-label="Menus">
+        <button type="button" class="menu-tab is-active" role="tab" id="tab-evening" aria-selected="true" aria-controls="panel-evening" data-menu-tab="evening">Evening Menu (Thu&ndash;Sat)</button>
+        <button type="button" class="menu-tab" role="tab" id="tab-lunch" aria-selected="false" aria-controls="panel-lunch" data-menu-tab="lunch">Lunch Menu</button>
+      </div>
+
+      <div id="panel-evening" class="menu-panel" role="tabpanel" aria-labelledby="tab-evening">
+        <div class="menu-grid">
+          <div class="menu-category">
+            <h3 class="menu-cat-title">Shareables <span class="menu-cat-subtitle">For the Table</span></h3>
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Vegetalian</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$19.00</span>
+                </div>
+                <p class="menu-item-desc">Fresh mozzarella, provolone, marinated artichoke hearts, tomatoes, fresh basil, balsamic glaze, roasted red pepper-olive relish. Served with garlic crostini.</p>
               </div>
-              <p class="menu-item-desc">Fresh mozzarella, provolone, marinated artichoke hearts, tomatoes, fresh basil, balsamic glaze, roasted red pepper-olive relish. Served with garlic crostini.</p>
-            </div>
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Across the Pond</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$19.00</span>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Across the Pond</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$19.00</span>
+                </div>
+                <p class="menu-item-desc">A sweet and savory selection of brie, gouda, sharp cheddar, grapes, dark chocolate, salami, prosciutto, caramelized onion-apple chutney. Served with garlic crostini crackers.</p>
               </div>
-              <p class="menu-item-desc">A sweet and savory selection of brie, gouda, sharp cheddar, grapes, dark chocolate, salami, prosciutto, caramelized onion-apple chutney. Served with garlic crostini crackers.</p>
-            </div>
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Vegeterranean Hummus Platter</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$19.00</span>
-              </div>
-              <p class="menu-item-desc">Smoky roasted carrot hummus, cucumber, carrot, mixed olives, pickled red onions, bell peppers. Served with pita.</p>
-            </div>
-          </div>
-        </div>
-        <div class="menu-category menu-category--tall">
-          <h3 class="menu-cat-title">Small Plates <span class="menu-cat-subtitle">All Gluten Free</span></h3>
-          <div class="menu-items">
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Caprese Crostini</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$13.00</span>
-              </div>
-              <p class="menu-item-desc">Garlic crostini topped with cherry tomatoes, fresh basil, mozzarella, balsamic glaze.</p>
-            </div>
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Meatballs</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$15.00</span>
-              </div>
-              <p class="menu-item-desc">Beef meatballs in herb tomato sauce with tomato jam, microgreens, goat cheese.</p>
-            </div>
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Chicken Piccata</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$22.00</span>
-              </div>
-              <p class="menu-item-desc">Pan seared chicken breast over cheesy polenta finished with a lemon caper pan sauce.</p>
-            </div>
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">333 Winter Salad</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$13.00</span>
-              </div>
-              <p class="menu-item-desc">Arugula, kale, pickled red onion, beet, granny smith apples, goat cheese finished with balsamic vinaigrette.</p>
-            </div>
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Eggplant Stacker</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$15.00</span>
-              </div>
-              <p class="menu-item-desc">Gluten free breaded crispy eggplant, stacked and layered with fresh mozzarella and herbed red sauce.</p>
-            </div>
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Soup of the Day</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$10.00</span>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Vegeterranean Hummus Platter</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$19.00</span>
+                </div>
+                <p class="menu-item-desc">Smoky roasted carrot hummus, cucumber, carrot, mixed olives, pickled red onions, bell peppers. Served with pita.</p>
               </div>
             </div>
           </div>
-        </div>
-        <div class="menu-category">
-          <h3 class="menu-cat-title">Dessert <span class="menu-cat-subtitle">The Encore</span></h3>
-          <div class="menu-items">
-            <div class="menu-item">
-              <div class="menu-item-header">
-                <span class="menu-item-name">Flourless Chocolate Cake</span>
-                <span class="menu-item-dots"></span>
-                <span class="menu-item-price">$11.00</span>
+          <div class="menu-category menu-category--tall">
+            <h3 class="menu-cat-title">Small Plates <span class="menu-cat-subtitle">All Gluten Free</span></h3>
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Caprese Crostini</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$13.00</span>
+                </div>
+                <p class="menu-item-desc">Garlic crostini topped with cherry tomatoes, fresh basil, mozzarella, balsamic glaze.</p>
               </div>
-              <p class="menu-item-desc">Served with Berry Coulis and Whipped Cream.</p>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Meatballs</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$15.00</span>
+                </div>
+                <p class="menu-item-desc">Beef meatballs in herb tomato sauce with tomato jam, microgreens, goat cheese.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Chicken Piccata</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$22.00</span>
+                </div>
+                <p class="menu-item-desc">Pan seared chicken breast over cheesy polenta finished with a lemon caper pan sauce.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">333 Winter Salad</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$13.00</span>
+                </div>
+                <p class="menu-item-desc">Arugula, kale, pickled red onion, beet, granny smith apples, goat cheese finished with balsamic vinaigrette.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Eggplant Stacker</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$15.00</span>
+                </div>
+                <p class="menu-item-desc">Gluten free breaded crispy eggplant, stacked and layered with fresh mozzarella and herbed red sauce.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Soup of the Day</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$10.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="menu-category">
+            <h3 class="menu-cat-title">Dessert <span class="menu-cat-subtitle">The Encore</span></h3>
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Flourless Chocolate Cake</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$11.00</span>
+                </div>
+                <p class="menu-item-desc">Served with Berry Coulis and Whipped Cream.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
+
+      <div id="panel-lunch" class="menu-panel" role="tabpanel" aria-labelledby="tab-lunch" hidden>
+        <div class="menu-grid">
+          <div class="menu-category">
+            <h3 class="menu-cat-title">Soup &amp; Salad <span class="menu-cat-subtitle">Fresh &amp; House-Made</span></h3>
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Lunch Soup of the Day</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$10.00</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Roasted Beet &amp; Apple Winter Salad</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$13.00</span>
+                </div>
+                <p class="menu-item-desc">Roasted beets, Granny Smith apples, arugula, baby kale, house-pickled red onions, goat cheese, balsamic vinaigrette. Add Chicken &mdash; $5.00.</p>
+              </div>
+            </div>
+          </div>
+          <div class="menu-category menu-category--tall">
+            <h3 class="menu-cat-title">Sandwiches &amp; Paninis <span class="menu-cat-subtitle">Choice of Cup of House-Made Soup or Side House Salad</span></h3>
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Grilled Brie, Apple &amp; Bacon</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$15.00</span>
+                </div>
+                <p class="menu-item-desc">House-made gluten-free focaccia, Brie, Granny Smith apple, bacon, honey.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Italian Meatball Sandwich</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$13.00</span>
+                </div>
+                <p class="menu-item-desc">House-made beef meatballs, herbed red sauce, fresh mozzarella, basil, toasted GF focaccia.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Mediterranean Chicken Panini</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$15.00</span>
+                </div>
+                <p class="menu-item-desc">Herb-roasted chicken, artichoke hearts, olive tapenade, goat cheese, balsamic drizzle, pressed GF focaccia.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Crispy Eggplant Parmesan Panini</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$15.00</span>
+                </div>
+                <p class="menu-item-desc">GF breaded eggplant, fresh mozzarella, herbed red sauce, basil, pressed GF focaccia.</p>
+              </div>
+            </div>
+          </div>
+          <div class="menu-category">
+            <h3 class="menu-cat-title">Dessert <span class="menu-cat-subtitle">The Encore</span></h3>
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-name">Flourless Chocolate Cake</span>
+                  <span class="menu-item-dots"></span>
+                  <span class="menu-item-price">$11.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="menu-cta">
         <a href="https://order.toasttab.com/online/cafe-333-333-southwest-boulevard" target="_blank" rel="noopener" class="btn btn-primary">Order Online</a>
       </div>
@@ -609,7 +691,7 @@
   <!-- Background Music Note Animation -->
   <div class="floating-notes" aria-hidden="true" id="floatingNotes"></div>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
   <!-- Featurable: live Google reviews loader (see Social Proof section). -->
   <script src="https://cdn.featurable.com/widget/v2/embed.js" defer charset="UTF-8"></script>
 </body>

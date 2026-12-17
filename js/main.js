@@ -48,6 +48,28 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // ─── MENU TABS ──────────────────────────────────────────────
+  const menuTabs = document.querySelectorAll('[data-menu-tab]');
+  if (menuTabs.length) {
+    menuTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const targetId = tab.getAttribute('aria-controls');
+        menuTabs.forEach(t => {
+          const isSelected = t === tab;
+          t.classList.toggle('is-active', isSelected);
+          t.setAttribute('aria-selected', String(isSelected));
+          const panel = document.getElementById(t.getAttribute('aria-controls'));
+          if (panel) {
+            panel.hidden = !isSelected;
+            if (isSelected) {
+              panel.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+            }
+          }
+        });
+      });
+    });
+  }
+
   // ─── SCROLL REVEAL ANIMATIONS ───────────────────────────────
   const revealElements = () => {
     const reveals = document.querySelectorAll(
