@@ -741,6 +741,12 @@ a:hover {
   grid-template-columns: 1fr 1fr;
   gap: 3rem;
   margin-top: 3rem;
+  align-items: start;
+}
+
+.menu-category--tall {
+  grid-column: 2;
+  grid-row: 1 / span 2;
 }
 
 .menu-cat-title {
@@ -755,7 +761,7 @@ a:hover {
 
 .menu-cat-subtitle {
   font-family: var(--font-ui);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 400;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -1864,6 +1870,11 @@ a:hover {
 
   .menu-grid {
     grid-template-columns: 1fr;
+  }
+
+  .menu-category--tall {
+    grid-column: auto;
+    grid-row: auto;
   }
 }
 
